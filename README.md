@@ -19,6 +19,7 @@ Queued behind those: a PCAP C2 hunt, a home SIEM with investigation writeups, an
 ## Disclosures
 
 - **Trigger.dev.** Memory exhaustion in self-hosted Trigger.dev through an unauthenticated request to /auth/sso. Published as [GHSA-77m6-88q3-q7v3](https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3), CVE-2026-145063, CVSS 6.9, CWE-789, fixed in 4.8.6.
+- **Typebot.** WhatsApp preview sessions were tied only to a phone number. A signed-in user could start a preview for someone else's phone number or replace a preview already running on it, and the replies went to the attacker's bot. Published as [GHSA-5pwf-5grc-j498](https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498), CVSS 6.3, CWE-639, fixed in 3.21.0. CVE requested.
 - **Rerun.** SSRF in the company lookup that reached internal HTTP services, CWE-918. Disclosed Nov 25, 2026. Vendor acknowledged it Nov 26 and a fix was in the works. I offered to verify once patched.
 - **Keila.** Attacker-forged consent. A double opt-in token issued for one address could confirm a different address. CWE-345 and CWE-472. Disclosed Dec 1, 2026, vendor confirmed and fixed it Dec 3.
 

@@ -11,7 +11,7 @@
 <header class="site-header">
   <h1>Caleb (Kail) Kotz</h1>
   <p class="tagline">Founder of Zoltra. I write detections as code and disclose what I find auditing open-source repos.</p>
-  <p class="proof-strip">Published <a href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">CVE-2026-145063</a> (Trigger.dev) &middot; 5 tested Sigma-style rules, 5/5 passing &middot; 21-probe LLM injection assessment</p>
+  <p class="proof-strip">Published <a href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">CVE-2026-145063</a> (Trigger.dev) and <a href="https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498">GHSA-5pwf-5grc-j498</a> (Typebot) &middot; 5 tested Sigma-style rules, 5/5 passing &middot; 21-probe LLM injection assessment</p>
   <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
@@ -109,6 +109,15 @@
       </div>
       <p>Memory exhaustion in self-hosted Trigger.dev. An unauthenticated request to /auth/sso could exhaust server memory and kill the web process. Published as <a href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">GHSA-77m6-88q3-q7v3</a> (CVE-2026-145063, published Dec 4, 2026), fixed in 4.8.6.</p>
       <p class="tags">CVSS 6.9 Medium &middot; CWE-789</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <h3>Typebot</h3>
+        <span class="status done">Published</span>
+      </div>
+      <p>WhatsApp preview sessions were tied only to a phone number. A signed-in user could start a preview for someone else's phone number or replace a preview already running on it, and the replies went to the attacker's bot. Published as <a href="https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498">GHSA-5pwf-5grc-j498</a> (CVE requested, published Dec 24, 2026), fixed in 3.21.0.</p>
+      <p class="tags">CVSS 6.3 Medium &middot; CWE-639</p>
     </article>
 
     <article class="card">
