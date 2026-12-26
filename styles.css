@@ -163,14 +163,16 @@ body { margin: 0; background: #f6f5f0; }
   background: #278465;
 }
 .kk .open {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--line);
   border-radius: 50%;
   height: 42px;
   width: 42px;
   font-size: 25px;
   font-weight: 350;
+  line-height: 1;
 }
 .kk .open:before { content: "+"; }
 .kk details[open] .open:before { content: "−"; }
@@ -205,11 +207,15 @@ body { margin: 0; background: #f6f5f0; }
 }
 .kk .flow div {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  row-gap: 4px;
   padding: 16px 24px;
   background: #1a2022;
   align-items: center;
+  overflow-wrap: anywhere;
 }
+.kk .flow div > * { min-width: 0; }
 .kk .flow small { color: #a5b0b3; }
 .kk .flow div:nth-child(2) small { color: var(--accent); }
 
@@ -286,6 +292,10 @@ body { margin: 0; background: #f6f5f0; }
 .kk .step small { font-weight: 600; }
 .kk .step p { font-size: 16px; }
 .kk .mark a { letter-spacing: normal; }
+.kk .lineup > * { min-width: 0; }
+.kk .workrow > div { min-width: 0; }
+.kk .lineup h2, .kk .lineup .mono, .kk .workrow h3, .kk .workrow p { overflow-wrap: anywhere; }
+.kk .lineup h2, .kk .workrow h3 { hyphens: auto; }
 .kk .step { border-top: 1px solid var(--ink); }
 .kk .step small:before {
   content: "";
