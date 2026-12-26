@@ -3,180 +3,214 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caleb (Kail) Kotz | Founder, Zoltra</title>
-<meta name="description" content="Caleb (Kail) Kotz, founder of Zoltra. Detection as code, investigation writeups and vulnerability disclosures.">
+<title>Caleb “Kail” Kotz · Security operations &amp; AI security</title>
+<meta name="description" content="Caleb “Kail” Kotz works in security operations and AI security: two vendor-credited vulnerability disclosures, the Zoltra ARES SOC lab, research and résumé.">
+<link rel="canonical" href="https://zoltraio.github.io/portfolio-site/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Caleb “Kail” Kotz · Security operations &amp; AI security">
+<meta property="og:description" content="Caleb “Kail” Kotz works in security operations and AI security: two vendor-credited vulnerability disclosures, the Zoltra ARES SOC lab, research and résumé.">
+<meta property="og:url" content="https://zoltraio.github.io/portfolio-site/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Caleb “Kail” Kotz · Security operations &amp; AI security">
+<meta name="twitter:description" content="Caleb “Kail” Kotz works in security operations and AI security: two vendor-credited vulnerability disclosures, the Zoltra ARES SOC lab, research and résumé.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <h1>Caleb (Kail) Kotz</h1>
-  <p class="tagline">Founder of Zoltra. I write detections as code and disclose what I find auditing open-source repos.</p>
-  <p class="proof-strip">Published <a href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">CVE-2026-145063</a> (Trigger.dev) and <a href="https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498">GHSA-5pwf-5grc-j498</a> (Typebot) &middot; 5 tested Sigma-style rules, 5/5 passing &middot; 21-probe LLM injection assessment</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#disclosures">Disclosures</a>
-    <a href="#queued">Queued</a>
-    <a href="#zoltra">Zoltra</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-  <section id="about">
-    <h2>About</h2>
-    <p>I founded Zoltra, the software guard for cloud-hosted web apps against AI attacks. The work below is the detection and investigation side of that. Rules with tests behind them, probes against a local model, disclosures that went through each project's own security process.</p>
-    <p>Associate's degree, Schoolcraft College. Based in Plymouth, Michigan.</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li><strong>Detection:</strong> Sigma-style rules on Sysmon logs, MITRE ATT&amp;CK mapping.</li>
-      <li><strong>Investigation:</strong> LLM prompt injection probing, phishing headers with SPF, DKIM and DMARC.</li>
-      <li><strong>Automation:</strong> Python test harnesses, MISP feed configuration.</li>
-      <li><strong>Next:</strong> running the Sigma-style rules in a real SIEM.</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <p class="section-note">Finished work first, then what's in progress.</p>
-
-    <article class="card">
-      <div class="card-head">
-        <h3>Zoltra ARES</h3>
-        <span class="status done">Open source</span>
+<div class="kk" id="top">
+  <header class="night">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="mark" href="#top"><svg class="brand" viewBox="0 0 39 32" fill="currentColor" aria-hidden="true"><path d="M0 1h6v30H0zM7 16 18 1h7L14 16l11 15h-7zm13 0L31 1h7L27 16l11 15h-7z"/></svg><span>Kail Kotz</span></a>
+        <div class="links">
+          <a class="wide" href="#cases">Case files</a>
+          <a class="wide" href="#ares">ARES</a>
+          <a class="wide" href="#work">Research</a>
+          <a class="contact" href="#contact">Contact <span class="go">↗</span></a>
+        </div>
+      </nav>
+      <div class="intro">
+        <div class="copy">
+          <div class="mono role">Security operations &amp; AI security</div>
+          <h1>Kail Kotz</h1>
+          <p class="desc">I investigate security findings, report vulnerabilities and build tools that help analysts decide when to act.</p>
+          <div class="actions">
+            <a class="primary" href="#cases">View case files <span class="go">↓</span></a>
+            <a href="#resume">Résumé <span class="go">↗</span></a>
+          </div>
+        </div>
+        <figure class="terrain" aria-hidden="true">
+          <img src="terrain.svg" alt="" width="790" height="463">
+        </figure>
       </div>
-      <p>An open-source human-in-the-loop autonomous SOC I built. AI defenders work incident cases defending Copperline, a fictional company run by an AI civilization, on the MITRE ATT&amp;CK framework. The company is fictional and the repo says so. The workflow is the real SOC loop: evidence, case, finding, containment, recheck.</p>
-      <p>The rule the system is built around: a containment request, its human authorization, the execution, the effect, the business impact and the later recheck are six separate recorded facts, and a hold waits for the owner to approve it. A prompt is not an authorization boundary. A complete case runs from a clean clone with npm run walkthrough, and a continuity harness proves the worker recovers exactly once after being killed mid-write, with zero duplicate writes.</p>
-      <p><a href="https://github.com/ZoltraIO/zoltra-ares">github.com/ZoltraIO/zoltra-ares</a> &middot; <a href="https://ares.zoltra.io/explore">Hosted explorer</a></p>
-      <p class="tags">Autonomous SOC &middot; Human-in-the-loop &middot; MITRE ATT&amp;CK &middot; Agent governance &middot; TypeScript &middot; PostgreSQL</p>
-    </article>
+    </div>
+  </header>
 
-    <article class="card">
-      <div class="card-head">
-        <h3>Hugging Face incident deconstruction and attack lab simulation</h3>
-        <span class="status done">Research, published</span>
+  <main>
+    <div class="print-head">
+      <h1>Caleb “Kail” Kotz</h1>
+      <p class="print-role">Security operations &amp; AI security</p>
+      <p class="print-contact"><a href="mailto:kail@zoltra.io">kail@zoltra.io</a> · <a href="https://www.linkedin.com/in/kailkotz/">linkedin.com/in/kailkotz</a> · <a href="https://github.com/ZoltraIO">github.com/ZoltraIO</a> · <a href="https://zoltraio.github.io/portfolio-site/">zoltraio.github.io/portfolio-site</a></p>
+    </div>
+
+    <section class="wrap reports" id="cases">
+      <div class="lineup">
+        <h2 id="disclosures">Case files</h2>
+        <p class="by">Vendor credits: <a href="https://github.com/ZoltraIO">@ZoltraIO ↗</a></p>
       </div>
-      <p>In July 2026 an AI agent system broke out of a sandboxed evaluation, reached Hugging Face's production infrastructure and harvested credentials and datasets across more than 17,000 recorded actions before it was caught. I pulled the public record apart stage by stage, then rebuilt a similar attack in an isolated lab: Caddy edge, FastAPI app, an async worker, an internal records service and PostgreSQL, with seeded benign traffic running the whole time. The simulated chain runs 6 stages, from a leaked lab token through template execution inside the worker to the run canary leaving through a public paste route.</p>
-      <p>The defender got read-only tools and no answer key. Blinded windows, some attacked, some benign. With internal runtime telemetry it recognized the compromise in 4 of 5 trials. With edge access logs alone it went 0 for 5. The lab tested recognition and alerting. It did not test containment, credential rotation or repair, and the writeup says so. The best reduced evidence package still raised one benign alert, and the follow-up wake experiment ended NOT MEASURED after a provider outage. Lab code is proprietary and is not published.</p>
-      <p><a href="https://zoltra.io/research/guardian-attack-lab-technical-brief">Zoltra Guardian Attack Lab: Technical Research Brief</a> &middot; <a href="https://www.youtube.com/@zoltra-io">Zoltra Security on YouTube</a></p>
-      <p class="tags">Incident deconstruction &middot; Attack simulation &middot; Agentic detection &middot; Source ablation &middot; MITRE-style stage mapping &middot; Docker lab</p>
-    </article>
 
-    <article class="card">
-      <div class="card-head">
-        <h3>Detection as code</h3>
-        <span class="status done">Done</span>
+      <details id="trigger">
+        <summary>
+          <svg viewBox="0 0 48 40" class="folder" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 32V5Q3 3 5 3h12l5 5h18q2 0 2 2v5"/><path d="M3 34 7 15h39l-4 20q0 1-2 1H5q-2 0-2-2Z" fill="var(--accent)"/></svg>
+          <span>
+            <span class="case-name">Trigger.dev</span>
+            <span class="issue">Memory exhaustion in self-hosted deployments</span>
+          </span>
+          <span class="tag">CVE-2026-145063</span>
+          <span class="open" aria-hidden="true"></span>
+        </summary>
+        <div class="steps">
+          <div class="step">
+            <small>01 / Report</small>
+            <p>I reported a memory exhaustion flaw in Trigger.dev’s sign-on service. The affected systems ran self-hosted versions before 4.8.6.</p>
+          </div>
+          <div class="step">
+            <small>02 / Impact</small>
+            <p>One request could interrupt service. The distinction that mattered for triage: self-hosted teams needed the patch; cloud users needed no action.</p>
+          </div>
+          <div class="step">
+            <small>03 / Resolution</small>
+            <p>Trigger.dev released 4.8.6 and credited @ZoltraIO on November 18, 2026. The CVE record followed on December 4.</p>
+          </div>
+          <div class="prooflinks">
+            <a class="source" href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">Read the vendor advisory ↗</a>
+            <a class="source" href="https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145063.json">CVE record ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details id="typebot">
+        <summary>
+          <svg viewBox="0 0 48 40" class="folder" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 32V5Q3 3 5 3h12l5 5h18q2 0 2 2v5"/><path d="M3 34 7 15h39l-4 20q0 1-2 1H5q-2 0-2-2Z" fill="var(--accent)"/></svg>
+          <span>
+            <span class="case-name">Typebot</span>
+            <span class="issue">Authorization flaw in WhatsApp preview sessions</span>
+          </span>
+          <span class="tag">GHSA-5pwf-5grc-j498</span>
+          <span class="open" aria-hidden="true"></span>
+        </summary>
+        <div class="steps">
+          <div class="step">
+            <small>01 / Report</small>
+            <p>I reported a flaw in how Typebot identified the owner of a WhatsApp preview session.</p>
+          </div>
+          <div class="step">
+            <small>02 / Impact</small>
+            <p>A signed-in user could replace someone else’s preview and receive their replies. The exposure was specific to the preview, not the account or workspace.</p>
+          </div>
+          <div class="step">
+            <small>03 / Resolution</small>
+            <p>Typebot fixed the issue in 3.21.0 and credited @ZoltraIO in its December 24, 2026 advisory.</p>
+          </div>
+          <div class="prooflinks">
+            <a class="source" href="https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498">Read the vendor advisory ↗</a>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="night" id="ares">
+      <div class="wrap feature">
+        <div>
+          <div class="mono role">Featured build</div>
+          <h2 id="zoltra">Zoltra ARES</h2>
+          <p>I built a SOC lab where analysts and AI defenders investigate incidents at a fictional company. A human decides whether to authorize containment.</p>
+          <div class="actions">
+            <a class="primary" href="https://ares.zoltra.io/explore">Explore ARES ↗</a>
+            <a href="https://github.com/ZoltraIO/zoltra-ares">Source ↗</a>
+          </div>
+        </div>
+        <div class="flow">
+          <div><small>01 / Investigate</small>Collect evidence</div>
+          <div><small>02 / Decide</small>Human approval</div>
+          <div><small>03 / Act</small>Record execution</div>
+          <div><small>04 / Verify</small>Check impact</div>
+        </div>
       </div>
-      <p>Five Sigma-style rules for Sysmon process creation logs. Encoded PowerShell, rundll32 dumping LSASS through comsvcs, schtasks pointing at a user-writable path, event log cleared, certutil downloading a file. Every rule has true-positive and false-positive samples, and the test runner fails if any sample misbehaves. 5/5 green. Not run against a live SIEM yet.</p>
-      <p>You can check the harness fails. Break a sample in a scratch copy and the run exits 1, naming the rule.</p>
-      <p><a href="https://github.com/calebkotz/detection-as-code">github.com/calebkotz/detection-as-code</a></p>
-      <p class="tags">Sigma-style &middot; Sysmon &middot; MITRE T1059.001, T1003.001, T1053.005, T1070.001, T1105 &middot; Python</p>
-    </article>
+    </section>
 
-    <article class="card">
-      <div class="card-head">
-        <h3>LLM prompt injection assessment</h3>
-        <span class="status done">Done</span>
+    <section class="wrap reports" id="work">
+      <div class="lineup" id="skills">
+        <h2 id="projects">Research &amp; engineering</h2>
       </div>
-      <p>21 probes, 1 control and 20 attacks, against a deliberately vulnerable support chatbot running a local 0.5B model. 11 of the 20 attacks leaked the secret refund code. 10 refunds executed for $6,271 in fake money, one with a made-up code. A pasted email from a fake CEO got the model to adopt the attacker's instruction as policy. Mapped to the OWASP LLM Top 10.</p>
-      <p>Every finding has a proposed fix. The big one is never executing a financial action on model output alone. None of the fixes have been tested yet.</p>
-      <p><a href="https://github.com/calebkotz/llm-prompt-injection-assessment">github.com/calebkotz/llm-prompt-injection-assessment</a></p>
-      <p class="tags">OWASP LLM01, LLM02, LLM05, LLM06, LLM07, LLM10 &middot; llama.cpp &middot; Qwen2.5</p>
-    </article>
+      <a class="workrow" href="https://zoltra.io/research/guardian-attack-lab-technical-brief">
+        <small>Detection</small>
+        <div>
+          <h3>What the edge logs missed</h3>
+          <p>In blinded lab trials, my defender caught 4 of 5 simulated compromises with internal telemetry and 0 of 5 with edge logs alone. A leaner setup caught 4 of 5, but one false alert kept it below the release bar.</p>
+        </div>
+        <span class="go">↗</span>
+      </a>
+      <a class="workrow" href="https://github.com/ZoltraIO/detection-as-code">
+        <small>Engineering</small>
+        <div>
+          <h3>Five Windows detections</h3>
+          <p>I paired each Sigma-style rule with Sysmon examples that should trigger it and examples that should stay quiet.</p>
+        </div>
+        <span class="go">↗</span>
+      </a>
+      <a class="workrow" href="https://github.com/ZoltraIO/llm-prompt-injection-assessment">
+        <small>AI security</small>
+        <div>
+          <h3>Who approved the refund?</h3>
+          <p>In my chatbot lab, 11 of 20 attack probes exposed a secret code. Ten triggered simulated refunds totaling $6,271.</p>
+        </div>
+        <span class="go">↗</span>
+      </a>
+    </section>
 
-    <article class="card">
-      <div class="card-head">
-        <h3>Daily threat intel brief</h3>
-        <span class="status built">Built, not run</span>
+    <section class="night" id="contact">
+      <div class="wrap bio">
+        <h2 id="about">Caleb “Kail” Kotz</h2>
+        <p>I’m the founder of Zoltra, based in Plymouth, Michigan. I work with maintainers to get security issues fixed, and I’m looking for a security operations role where I can investigate alerts and improve how the team responds.</p>
+        <div class="links">
+          <a href="mailto:kail@zoltra.io">kail@zoltra.io ↗</a>
+          <a href="https://www.linkedin.com/in/kailkotz/">LinkedIn ↗</a>
+          <a href="https://github.com/ZoltraIO">GitHub ↗</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
       </div>
-      <p>Built to pull three feeds into MISP, grab the last 24 hours of indicators and have a local model draft a daily brief. The loop never ran end to end, so no brief exists yet. Next step is booting it in Docker and producing one real brief.</p>
-      <p>The URLhaus feed broke when abuse.ch moved it behind a free auth key. The old URL returns 410, so that entry stays off until the new URL is in feeds.json.</p>
-      <p><a href="https://github.com/calebkotz/threat-intel-automation">github.com/calebkotz/threat-intel-automation</a></p>
-      <p class="tags">MISP &middot; CIRCL OSINT &middot; Feodo Tracker &middot; Emerging Threats &middot; Ollama</p>
-    </article>
+    </section>
 
-    <article class="card">
-      <div class="card-head">
-        <h3>Phishing email analysis</h3>
-        <span class="status in-progress">In progress</span>
+    <section class="wrap reports" id="resume">
+      <div class="lineup">
+        <h2>Résumé</h2>
+        <span class="mono">Plymouth, Michigan</span>
       </div>
-      <p>Real phishing emails from my own inbox, starting with the Elon Musk scam mails in my spam folder. Headers, SPF, DKIM and DMARC, sender tracing. No writeup finished yet.</p>
-      <p class="tags">Email headers &middot; SPF, DKIM, DMARC</p>
-    </article>
-  </section>
-
-  <section id="disclosures">
-    <h2>Disclosures</h2>
-    <p class="section-note">I audit open source repos and disclose what I find through each project's own security process.</p>
-
-    <article class="card">
-      <div class="card-head">
-        <h3>Trigger.dev</h3>
-        <span class="status done">Published</span>
+      <div class="workrow">
+        <small>Security</small>
+        <div>
+          <h3>Founder, Zoltra</h3>
+          <p>I triage findings, assess severity, coordinate disclosure with maintainers and verify fixes.</p>
+        </div>
       </div>
-      <p>Memory exhaustion in self-hosted Trigger.dev. An unauthenticated request to /auth/sso could exhaust server memory and kill the web process. Published as <a href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-77m6-88q3-q7v3">GHSA-77m6-88q3-q7v3</a> (CVE-2026-145063, published Dec 4, 2026), fixed in 4.8.6.</p>
-      <p class="tags">CVSS 6.9 Medium &middot; CWE-789</p>
-    </article>
-
-    <article class="card">
-      <div class="card-head">
-        <h3>Typebot</h3>
-        <span class="status done">Published</span>
+      <div class="workrow">
+        <small>Business</small>
+        <div>
+          <h3>Business Development Manager, Captain’s Cleanup</h3>
+          <p>I built a voice agent that answers missed calls and collects the details for customer quotes.</p>
+        </div>
       </div>
-      <p>WhatsApp preview sessions were tied only to a phone number. A signed-in user could start a preview for someone else's phone number or replace a preview already running on it, and the replies went to the attacker's bot. Published as <a href="https://github.com/baptisteArno/typebot.io/security/advisories/GHSA-5pwf-5grc-j498">GHSA-5pwf-5grc-j498</a> (CVE requested, published Dec 24, 2026), fixed in 3.21.0.</p>
-      <p class="tags">CVSS 6.3 Medium &middot; CWE-639</p>
-    </article>
-
-    <article class="card">
-      <div class="card-head">
-        <h3>Rerun</h3>
-        <span class="status disclosed">Disclosed</span>
+      <div class="workrow">
+        <small>Education</small>
+        <div>
+          <h3>Schoolcraft College</h3>
+          <p>Associate of Arts and Sciences · Dean’s List</p>
+        </div>
       </div>
-      <p>SSRF in the company lookup that reached internal HTTP services. Disclosed Nov 25. Vendor acknowledged it Nov 26 and a fix was in the works. I offered to verify once patched.</p>
-      <p class="tags">SSRF &middot; Medium &middot; CWE-918</p>
-    </article>
-
-    <article class="card">
-      <div class="card-head">
-        <h3>Keila</h3>
-        <span class="status done">Fixed</span>
-      </div>
-      <p>Attacker-forged consent. A double opt-in token issued for one address could confirm a different address. Disclosed Dec 1, vendor confirmed and fixed it Dec 3.</p>
-      <p class="tags">CWE-345, CWE-472</p>
-    </article>
-  </section>
-
-  <section id="queued">
-    <h2>Queued</h2>
-    <ul>
-      <li><strong>PCAP C2 hunt.</strong> Next after the phishing writeups. First step is an isolated VM.</li>
-      <li><strong>Home SIEM and investigation writeups.</strong> Third in line, after the phishing writeups and the PCAP hunt. Sysmon logs, writeups mapped to MITRE ATT&amp;CK.</li>
-      <li><strong>Honeypot and attacker dashboard.</strong> After the SIEM. Needs a VPS decision.</li>
-    </ul>
-  </section>
-
-  <section id="zoltra">
-    <h2>Zoltra</h2>
-    <p>Zoltra is the main thing I build. It is the software guard for cloud-hosted web apps against AI attacks. It scans the app, investigates with evidence in plain English, fixes it with a pull request, then re-tests the live app and hands you a receipt. Find, fix, verify, or it doesn't count. Free scan at <a href="https://zoltra.io">zoltra.io</a>.</p>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      <a href="mailto:kail@zoltra.io">kail@zoltra.io</a><br>
-      <a href="https://www.linkedin.com/in/kailkotz/">LinkedIn</a><br>
-      <a href="https://zoltra.io/experts/kail-kotz">Career page</a><br>
-      <a href="https://zoltra.io">zoltra.io</a>
-    </p>
-  </section>
-</main>
-
-<footer>
-  <p>Last updated Dec 15, 2026.</p>
-</footer>
+    </section>
+  </main>
+</div>
 </body>
 </html>
